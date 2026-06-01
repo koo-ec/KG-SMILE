@@ -1,5 +1,5 @@
 langchain>=0.2
-langchain-community>=0.2
+langchain-community>=0.3.31
 langchain-openai>=0.1
 matplotlib>=3.7
 networkx>=3.0
