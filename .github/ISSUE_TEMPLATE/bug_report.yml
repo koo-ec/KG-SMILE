@@ -1,0 +1,78 @@
+name: Bug report
+description: Report a reproducible problem with KG-SMILE.
+title: "[Bug]: "
+labels: ["bug", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve KG-SMILE. Please do not report security vulnerabilities, leaked credentials, or private data here; use the security policy instead.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - Python package
+        - Notebook or experiment
+        - Knowledge graph construction
+        - Explainability metric
+        - Visualization
+        - Documentation
+        - Packaging or installation
+        - Continuous integration
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the bug and its impact.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Provide the smallest example that shows the problem. Redact credentials and private data.
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect KG-SMILE to do?
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include versions when possible.
+      value: |
+        - OS:
+        - Python:
+        - KG-SMILE version or commit:
+        - Relevant notebook:
+        - Relevant package versions:
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error output or logs
+      description: Paste traceback, command output, or notebook cell output. Redact secrets and private data.
+      render: shell
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues for similar reports.
+          required: true
+        - label: This is not a security vulnerability and does not include credentials or private data.
+          required: true

@@ -1,0 +1,45 @@
+name: Research task
+description: Propose a paper, metric, dataset, experiment, or evaluation task for KG-SMILE.
+title: "[Research]: "
+labels: ["research", "needs triage"]
+body:
+  - type: dropdown
+    id: task_type
+    attributes:
+      label: Task type
+      options:
+        - Paper or literature review
+        - Method implementation
+        - Explainability metric
+        - Evaluation experiment
+        - Dataset or knowledge graph
+        - Figure or visualization
+        - Notebook cleanup
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Explain the proposed research task.
+    validations:
+      required: true
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Motivation
+      description: Why is this useful for explainable KG-RAG or GraphRAG?
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References or data source
+      description: Link papers, datasets, licenses, notebooks, or prior implementations.
+  - type: checkboxes
+    id: data_license
+    attributes:
+      label: Data and licensing
+      options:
+        - label: I included source and license information for any proposed dataset or knowledge graph.
+        - label: The proposed data does not contain credentials, personal, sensitive, or confidential information.
